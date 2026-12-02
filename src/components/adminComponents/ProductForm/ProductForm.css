@@ -1,0 +1,111 @@
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.product-form h2 {
+  margin: 0 0 4px;
+  color: var(--text-h);
+  text-align: center;
+}
+
+.product-form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-form label {
+  color: var(--text-h);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.product-form input,
+.product-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+}
+
+.product-form input:not([type="file"]) {
+  min-height: 44px;
+}
+
+.product-form input[type="file"] {
+  padding: 8px;
+  font-size: 0.85rem;
+}
+
+.product-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.product-form input:focus-visible,
+.product-form textarea:focus-visible {
+  border-color: #4f46e5;
+  outline: 2px solid rgb(79 70 229 / 25%);
+  outline-offset: 1px;
+}
+
+.product-form .btn {
+  min-height: 44px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.product-form .btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #4338ca;
+}
+
+.product-form .btn:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 3px;
+}
+
+.product-form .btn:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.product-form .error {
+  color: #dc2626;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 480px) {
+  .product-form {
+    gap: 18px;
+    padding: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-form .btn {
+    transition: none;
+  }
+}

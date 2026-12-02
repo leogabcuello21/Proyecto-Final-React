@@ -1,0 +1,87 @@
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: min(100% - 32px, 420px);
+  box-sizing: border-box;
+  margin: 56px auto;
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.login-form h2 {
+  margin: 0;
+  color: var(--text-h);
+  text-align: center;
+}
+
+.login-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.login-form label {
+  color: var(--text-h);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.login-form input {
+  width: 100%;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+}
+
+.login-form input:focus-visible {
+  border-color: #4f46e5;
+  outline: 2px solid rgb(79 70 229 / 25%);
+  outline-offset: 1px;
+}
+
+.login-form button[type="submit"] {
+  min-height: 44px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.login-form button[type="submit"]:hover {
+  transform: translateY(-2px);
+  background: #4338ca;
+}
+
+.login-form button[type="submit"]:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .login-form {
+    margin: 32px auto;
+    padding: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login-form button[type="submit"] {
+    transition: none;
+  }
+}

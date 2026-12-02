@@ -1,0 +1,11 @@
+.product-form-container {
+  width: min(100% - 32px, 680px);
+  box-sizing: border-box;
+  margin: 48px auto;
+}
+
+@media (max-width: 480px) {
+  .product-form-container {
+    margin: 32px auto;
+  }
+}
